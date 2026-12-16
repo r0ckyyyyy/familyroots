@@ -1,0 +1,17 @@
+{
+  "title": "Bennett Family",
+  "people": [
+    {"id":"p1","name":"Arthur Bennett","gender":"male","dob":"1928-04-12","dateOfDeath":"2009-11-03","profession":"Farmer","fatherId":null,"motherId":null,"spouses":[{"id":"p2","status":"married","date":"1950-06-10"}],"notes":"Sample ancestor."},
+    {"id":"p2","name":"Eleanor Bennett","gender":"female","dob":"1932-07-21","dateOfDeath":"2015-02-18","profession":"Teacher","fatherId":null,"motherId":null,"spouses":[{"id":"p1","status":"married","date":"1950-06-10"}],"notes":""},
+    {"id":"p3","name":"James Bennett","gender":"male","dob":"1955-03-09","dateOfDeath":"","profession":"Civil Engineer","fatherId":"p1","motherId":"p2","spouses":[{"id":"p4","status":"married","date":"1978-08-20"}],"notes":""},
+    {"id":"p4","name":"Margaret Bennett","gender":"female","dob":"1958-09-14","dateOfDeath":"","profession":"Nurse","fatherId":null,"motherId":null,"spouses":[{"id":"p3","status":"married","date":"1978-08-20"}],"notes":""},
+    {"id":"p5","name":"Susan Carter","gender":"female","dob":"1960-12-02","dateOfDeath":"","profession":"Physician","fatherId":"p1","motherId":"p2","spouses":[{"id":"p6","status":"married","date":"1981-04-11"}],"notes":""},
+    {"id":"p6","name":"David Carter","gender":"male","dob":"1957-06-25","dateOfDeath":"","profession":"Accountant","fatherId":null,"motherId":null,"spouses":[{"id":"p5","status":"married","date":"1981-04-11"}],"notes":""},
+    {"id":"p7","name":"Michael Bennett","gender":"male","dob":"1982-01-30","dateOfDeath":"","profession":"Architect","fatherId":"p3","motherId":"p4","spouses":[{"id":"p8","status":"married","date":"2008-09-06"}],"notes":""},
+    {"id":"p8","name":"Laura Bennett","gender":"female","dob":"1985-05-19","dateOfDeath":"","profession":"Graphic Designer","fatherId":null,"motherId":null,"spouses":[{"id":"p7","status":"married","date":"2008-09-06"}],"notes":""},
+    {"id":"p9","name":"Emily Bennett","gender":"female","dob":"1986-08-08","dateOfDeath":"","profession":"Journalist","fatherId":"p3","motherId":"p4","spouses":[],"notes":""},
+    {"id":"p10","name":"Daniel Carter","gender":"male","dob":"1988-11-11","dateOfDeath":"","profession":"Software Developer","fatherId":"p6","motherId":"p5","spouses":[],"notes":""},
+    {"id":"p11","name":"Sophie Bennett","gender":"female","dob":"2012-04-03","dateOfDeath":"","profession":"Student","fatherId":"p7","motherId":"p8","spouses":[],"notes":""},
+    {"id":"p12","name":"Oliver Bennett","gender":"male","dob":"2015-10-27","dateOfDeath":"","profession":"Student","fatherId":"p7","motherId":"p8","spouses":[],"notes":""}
+  ]
+}
